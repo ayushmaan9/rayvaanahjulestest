@@ -1,0 +1,154 @@
+/* /css/pages/services.css (V6 - Final) */
+
+/* Re-use the global page header */
+@import url('real-estate.css'); 
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 992px) {
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.service-column {
+  background: var(--color-white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+}
+@media (min-width: 768px) {
+  .service-column { padding: 3rem; }
+}
+.service-column h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--color-accent-light);
+}
+.service-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.service-list-icon {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  background: var(--color-accent-light);
+  color: var(--color-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+.service-list li:hover .service-list-icon {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transform: scale(1.1);
+}
+.service-list-icon svg { width: 24px; height: 24px; }
+.service-list-text h5 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: 0.25rem;
+}
+.service-list-text p {
+  font-size: 0.95rem;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* --- NEW: EMI Calculator --- */
+.emi-calculator-card {
+  background: var(--color-white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+}
+@media (min-width: 768px) {
+  .emi-calculator-card { padding: 3rem; }
+}
+.emi-calculator-card h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+.emi-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .emi-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.emi-form-grid .form-group {
+  margin-bottom: 0;
+}
+.emi-calculator-card .btn-primary {
+  margin-top: 1rem;
+}
+
+#emi-result {
+  margin-top: 2.5rem;
+  background: var(--color-light-grey);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid var(--color-border);
+}
+#emi-result h3 {
+  font-size: 1.2rem;
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+#emi-amount {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 2rem;
+}
+.emi-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+.emi-details-grid h4 {
+  font-size: 1rem;
+  color: var(--color-text);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+.emi-details-grid p {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: 0;
+}
+.emi-lead-gen {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: var(--color-accent-light);
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+.emi-lead-gen p {
+  font-weight: 600;
+  color: var(--color-primary);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}

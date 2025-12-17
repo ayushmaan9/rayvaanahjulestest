@@ -1,0 +1,34 @@
+# Rayvaanah Realtors - Final V6 robots.txt
+# This file is optimized for SEO (Google) and GEO (AI).
+
+# --- 1. Global Rules for All Crawlers ---
+# We set a "default allow" policy. All crawlers can access everything,
+# except for the specific files/folders listed under "Disallow".
+User-agent: *
+
+# Security & Cleanup: Block sensitive folders and files
+Disallow: /backend/       # Block your backend server code
+Disallow: /cgi-bin/       # Block common server scripts
+Disallow: /wp-admin/      # Block common login page (good practice)
+Disallow: /temp/          # Block any temporary folders
+Disallow: /*.json$         # Block config files
+Disallow: /*.md$          # Block documentation files
+
+# --- 2. AI / GEO Rules (Generative Engine Optimization) ---
+# We explicitly welcome AI crawlers to use your content.
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# --- 3. Sitemap Location ---
+# This is one of the most important lines for SEO.
+# It tells all crawlers where to find the map of your website.
+Sitemap: https://www.rayvaanahrealtors.com/sitemap.xml
